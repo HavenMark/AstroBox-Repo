@@ -1,4 +1,4 @@
- l�յ��{��(j1L^:�O��M0��94��
+ a�&`��>r��-�s�	�)/E1�;$����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4095,8 +4095,10 @@ force_paidp�
 xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp�
 appswitcherAppSwitcher侧边栏canopus"play3yy*astrobox-resource-appswitcher2320e2ff:media/65078.pngBmedia/64827.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcb
 force_paidp�
-com.sxm.arknights.storyview方舟剧情	quick_app"	SXM081115*-astrobox-resource-com-sxm-arknights-storyview218dceb9:media/icon.pngB4media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webpJ明日方舟J	蜃晞芒JgalgameRxiaomiZxmrw5Z
+com.sxm.arknights.storyview方舟剧情	quick_app"	SXM081115*-astrobox-resource-com-sxm-arknights-storyview2e2526e9:media/icon.pngB4media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webpJ明日方舟J	蜃晞芒JgalgameRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 icu.ccicc.jslabJSLab社区版	quick_app"cciccicu*JSLab_AstroBox_Release276b0595:logo.pngBmedia/jslab-cover.jpgJJSJ工具J游戏J脚本J引擎RxiaomiZxmb9pZxmb10pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcp
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcp�
+979859118621鸣潮表盘 第一弹	watchface"
+lkjhg10576*astrobox-resource-9798901997242aff0485:media/icon-01.pngBmedia/cover-01.jpgJ鸣潮J小米手环10J小米手环11J表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp
